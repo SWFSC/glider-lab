@@ -1,0 +1,1 @@
+FCP data from previous deployments, including calanus-20261007 post deployment FCP, are available in the associated deployment prep folder

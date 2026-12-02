@@ -1,0 +1,3 @@
+The build for calanus-20261007 had altimeter issues. Notes and logs are available in the [deployment folder here](https://github.com/SWFSC/glider-lab/tree/main/deployment-prep/calanus-20261007-prep/glider-prep/altimeter-issue). 
+
+During calanus-20261007 post deployment FCP, we found the altimeter was not powering on and after some testing (swapping cables, new alt sensor) we decided to replace the altimeter sensor with a new one but keep the original extension cable. calanus has a new build in the database that reflects this change. 
