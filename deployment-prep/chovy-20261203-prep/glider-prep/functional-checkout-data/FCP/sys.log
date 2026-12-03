@@ -1,0 +1,158 @@
+2026-12-01T23:42:34  mission_end: chovy-2026-334-2-0 (0137.0000) status.mi
+2026-12-01T23:42:09   mission_surface: (0137.0000): immediately requested
+2026-12-01T23:42:05  mission_start: chovy-2026-334-2-0 (0137.0000) status.mi
+2026-12-01T23:03:43 APP_start 311349.080000, 
+2026-12-01T22:40:25 APP_end 311349.080000, 
+2026-12-01T21:26:29 APP_start 311349.080000, 
+2026-12-01T20:59:17 APP_end 311349.080000, 
+2026-12-01T20:53:36 APP_start 311349.080000, 
+2026-11-27T22:59:11 APP_end 311349.080000, 
+2026-11-27T22:56:57 APP_start 311349.080000, 
+2026-11-27T22:51:39 APP_end 311349.080000, 
+2026-11-27T21:58:22 APP_start 311349.080000, 
+2026-11-25T23:31:01 APP_end 311349.080000, 
+2026-11-25T23:28:41 APP_start 311349.080000, 
+2026-11-25T18:23:57 APP_end 311349.080000, 
+2026-11-25T18:21:52 APP_start 311349.080000, 
+2026-11-21T00:10:27 APP_end 311349.080000, 
+2026-11-21T00:08:43 APP_start 311349.080000, 
+2026-11-20T23:01:25 APP_end 311349.080000, 
+2026-11-20T22:59:34 APP_start 311349.080000, 
+2026-11-20T16:54:15 APP_end 311349.080000, 
+2026-11-20T16:03:21  mission_end: chovy-2026-306-0-158 (0133.0158) 1k_n.mi
+2026-11-20T15:49:55   mission_surface: (0133.0157): pitch not commanded
+2026-11-20T14:55:27   mission_surface: (0133.0155): pitch not commanded
+2026-11-20T13:32:32   mission_surface: (0133.0153): pitch not commanded
+2026-11-20T12:10:39   mission_surface: (0133.0151): pitch not commanded
+2026-11-20T10:51:51   mission_surface: (0133.0149): pitch not commanded
+2026-11-20T09:32:29   mission_surface: (0133.0147): pitch not commanded
+2026-11-20T08:10:56   mission_surface: (0133.0145): pitch not commanded
+2026-11-20T06:50:38   mission_surface: (0133.0143): pitch not commanded
+2026-11-20T05:31:33   mission_surface: (0133.0141): pitch not commanded
+2026-11-20T04:10:17   mission_surface: (0133.0139): pitch not commanded
+2026-11-20T02:09:08   mission_surface: (0133.0137): pitch not commanded
+2026-11-19T19:24:16   mission_surface: (0133.0135): pitch not commanded
+2026-11-19T12:37:46   mission_surface: (0133.0133): pitch not commanded
+2026-11-19T05:47:51   mission_surface: (0133.0130): pitch not commanded
+2026-11-19T00:30:21   mission_surface: (0133.0128): pitch not commanded
+2026-11-18T18:59:01   mission_surface: (0133.0126): pitch not commanded
+2026-11-18T13:36:44   mission_surface: (0133.0124): pitch not commanded
+2026-11-18T08:13:53   mission_surface: (0133.0122): pitch not commanded
+2026-11-18T05:20:13   mission_surface: (0133.0120): pitch not commanded
+2026-11-18T02:36:51   mission_surface: (0133.0118): pitch not commanded
+2026-11-17T23:45:30   mission_surface: (0133.0116): pitch not commanded
+2026-11-17T20:54:06   mission_surface: (0133.0114): pitch not commanded
+2026-11-17T17:24:09   mission_surface: (0133.0112): pitch not commanded
+2026-11-17T13:10:54   mission_surface: (0133.0110): pitch not commanded
+2026-11-17T08:28:56   mission_surface: (0133.0108): pitch not commanded
+2026-11-17T03:49:06   mission_surface: (0133.0106): pitch not commanded
+2026-11-16T22:59:01   mission_surface: (0133.0104): pitch not commanded
+2026-11-16T18:11:27   mission_surface: (0133.0102): pitch not commanded
+2026-11-16T09:57:04   mission_surface: (0133.0100): pitch not commanded
+2026-11-16T01:21:10   mission_surface: (0133.0096): pitch not commanded
+2026-11-15T15:53:03   mission_surface: (0133.0094): pitch not commanded
+2026-11-15T06:24:42   mission_surface: (0133.0092): pitch not commanded
+2026-11-14T21:10:29   mission_surface: (0133.0090): pitch not commanded
+2026-11-14T14:43:03   mission_surface: (0133.0088): pitch not commanded
+2026-11-14T08:18:15   mission_surface: (0133.0087): pitch not commanded
+2026-11-14T01:41:47   mission_surface: (0133.0085): pitch not commanded
+2026-11-13T19:14:46   mission_surface: (0133.0083): pitch not commanded
+2026-11-13T12:48:20   mission_surface: (0133.0081): pitch not commanded
+2026-11-13T06:30:40   mission_surface: (0133.0079): pitch not commanded
+2026-11-13T00:03:50   mission_surface: (0133.0077): pitch not commanded
+2026-11-12T17:33:53   mission_surface: (0133.0075): pitch not commanded
+2026-11-12T11:07:24   mission_surface: (0133.0073): pitch not commanded
+2026-11-12T04:25:01   mission_surface: (0133.0071): pitch not commanded
+2026-11-11T21:56:23   mission_surface: (0133.0069): pitch not commanded
+2026-11-11T15:16:29   mission_surface: (0133.0066): pitch not commanded
+2026-11-11T08:42:02   mission_surface: (0133.0064): pitch not commanded
+2026-11-11T05:19:35   mission_surface: (0133.0062): pitch not commanded
+2026-11-11T02:11:32   mission_surface: (0133.0060): pitch not commanded
+2026-11-10T23:21:55   mission_surface: (0133.0058): pitch not commanded
+2026-11-10T20:30:07   mission_surface: (0133.0056): pitch not commanded
+2026-11-10T13:49:31   mission_surface: (0133.0054): pitch not commanded
+2026-11-10T07:10:17   mission_surface: (0133.0052): pitch not commanded
+2026-11-10T00:24:08   mission_surface: (0133.0050): pitch not commanded
+2026-11-09T17:46:36   mission_surface: (0133.0048): pitch not commanded
+2026-11-09T11:02:30   mission_surface: (0133.0046): pitch not commanded
+2026-11-09T04:34:56   mission_surface: (0133.0044): pitch not commanded
+2026-11-08T21:57:51   mission_surface: (0133.0041): pitch not commanded
+2026-11-08T15:20:19   mission_surface: (0133.0039): pitch not commanded
+2026-11-08T08:38:01   mission_surface: (0133.0037): pitch not commanded
+2026-11-08T01:41:17   mission_surface: (0133.0034): pitch not commanded
+2026-11-07T22:16:24   mission_surface: (0133.0032): pitch not commanded
+2026-11-07T15:46:02   mission_surface: (0133.0030): pitch not commanded
+2026-11-07T09:23:14   mission_surface: (0133.0028): pitch not commanded
+2026-11-07T03:06:12   mission_surface: (0133.0026): pitch not commanded
+2026-11-06T20:48:10   mission_surface: (0133.0024): pitch not commanded
+2026-11-06T14:29:22   mission_surface: (0133.0022): pitch not commanded
+2026-11-06T08:11:46   mission_surface: (0133.0020): pitch not commanded
+2026-11-06T03:30:10   mission_surface: (0133.0018): pitch not commanded
+2026-11-05T23:59:39   mission_surface: (0133.0016): pitch not commanded
+2026-11-05T16:54:43   mission_surface: (0133.0014): pitch not commanded
+2026-11-05T10:02:36   mission_surface: (0133.0012): pitch not commanded
+2026-11-05T03:12:33   mission_surface: (0133.0010): pitch not commanded
+2026-11-04T20:37:05   mission_surface: (0133.0008): pitch not commanded
+2026-11-04T13:54:08   mission_surface: (0133.0006): pitch not commanded
+2026-11-04T09:58:02   mission_surface: (0133.0004): pitch not commanded
+2026-11-04T06:00:56   mission_surface: (0133.0002): pitch not commanded
+2026-11-04T02:00:05   mission_surface: (0133.0000): pitch not commanded
+2026-11-03T22:04:30  mission_start: chovy-2026-306-0-0 (0133.0000) 1k_n.mi
+2026-11-03T21:19:07  mission_end: chovy-2026-302-0-25 (0132.0025) 1k_n.mi
+2026-11-03T21:18:46  abort_start: MS_ABORT_NOINPUT
+2026-11-03T21:12:24   mission_surface: (0132.0025): pitch not commanded
+2026-11-03T17:08:48   mission_surface: (0132.0023): pitch not commanded
+2026-11-03T12:23:54   mission_surface: (0132.0021): pitch not commanded
+2026-11-03T07:17:28   mission_surface: (0132.0018): pitch not commanded
+2026-11-03T00:58:27   mission_surface: (0132.0016): pitch not commanded
+2026-11-02T15:13:07   mission_surface: (0132.0015): pitch not commanded
+2026-11-02T05:18:31   mission_surface: (0132.0013): pitch not commanded
+2026-11-01T19:29:23   mission_surface: (0132.0011): pitch not commanded
+2026-11-01T09:33:55   mission_surface: (0132.0009): pitch not commanded
+2026-10-31T23:42:09   mission_surface: (0132.0007): pitch not commanded
+2026-10-31T13:35:07   mission_surface: (0132.0005): pitch not commanded
+2026-10-31T03:14:02   mission_surface: (0132.0000): pitch not commanded
+2026-10-30T17:31:59  mission_start: chovy-2026-302-0-0 (0132.0000) 1k_n.mi
+2026-10-30T17:30:14  mission_end: chovy-2026-297-5-48 (0131.0048) 1k_n.mi
+2026-10-30T17:12:02   mission_surface: (0131.0047): pitch not commanded
+2026-10-30T07:08:40   mission_surface: (0131.0045): pitch not commanded
+2026-10-29T21:02:38   mission_surface: (0131.0041): pitch not commanded
+2026-10-29T10:58:08   mission_surface: (0131.0039): pitch not commanded
+2026-10-29T00:51:02   mission_surface: (0131.0036): pitch not commanded
+2026-10-28T14:46:08   mission_surface: (0131.0034): pitch not commanded
+2026-10-28T04:58:06   mission_surface: (0131.0032): pitch not commanded
+2026-10-27T19:03:19   mission_surface: (0131.0030): pitch not commanded
+2026-10-27T09:14:24   mission_surface: (0131.0028): pitch not commanded
+2026-10-26T23:37:12   mission_surface: (0131.0026): pitch not commanded
+2026-10-26T17:07:26   mission_surface: (0131.0024): pitch not commanded
+2026-10-26T15:45:50   mission_surface: (0131.0022): no comms for a while
+2026-10-26T11:30:08   mission_surface: (0131.0020): pitch not commanded
+2026-10-26T10:02:29   mission_surface: (0131.0018): no comms for a while
+2026-10-26T05:53:33   mission_surface: (0131.0016): pitch not commanded
+2026-10-26T04:21:59   mission_surface: (0131.0014): no comms for a while
+2026-10-26T00:07:05   mission_surface: (0131.0012): pitch not commanded
+2026-10-25T21:03:27   mission_surface: (0131.0010): pitch not commanded
+2026-10-25T20:13:04   mission_surface: (0131.0008): pitch not commanded
+2026-10-25T19:30:16   mission_surface: (0131.0006): pitch not commanded
+2026-10-25T18:49:49   mission_surface: (0131.0004): pitch not commanded
+2026-10-25T18:19:40   mission_surface: (0131.0002): pitch not commanded
+2026-10-25T17:50:34   mission_surface: (0131.0000): pitch not commanded
+2026-10-25T17:41:48  mission_start: chovy-2026-297-5-0 (0131.0000) 1k_n.mi
+2026-10-25T17:31:55  mission_end: chovy-2026-297-4-0 (0130.0000) ini0.mi
+2026-10-25T17:31:35   mission_surface: (0130.0000): nothing commanded
+2026-10-25T17:27:00  mission_start: chovy-2026-297-4-0 (0130.0000) ini0.mi
+2026-10-25T17:21:41  mission_end: chovy-2026-297-3-0 (0129.0000) status.mi
+2026-10-25T17:20:43   mission_surface: (0129.0000): immediately requested
+2026-10-25T17:20:42  mission_start: chovy-2026-297-3-0 (0129.0000) status.mi
+2026-10-25T17:15:24  mission_end: chovy-2026-297-2-0 (0128.0000) initial.mi
+2026-10-25T17:13:00   mission_surface: (0128.0000): Hit a waypoint
+2026-10-25T17:12:15  mission_start: chovy-2026-297-2-0 (0128.0000) initial.mi
+2026-10-25T17:10:05 APP_start 311349.080000, 
+2026-10-25T16:08:13  mission_end: chovy-2026-297-1-0 (0127.0000) status.mi
+2026-10-25T16:07:07   mission_surface: (0127.0000): immediately requested
+2026-10-25T16:07:06  mission_start: chovy-2026-297-1-0 (0127.0000) status.mi
+2026-10-25T15:33:38  mission_end: chovy-2026-297-0-0 (0126.0000) status.mi
+2026-10-25T15:33:16   mission_surface: (0126.0000): immediately requested
+2026-10-25T15:33:16  mission_start: chovy-2026-297-0-0 (0126.0000) status.mi
+2026-10-25T15:28:36 APP_start 311349.080000, 
+2026-10-24T19:50:14 APP_end 311349.080000, 
