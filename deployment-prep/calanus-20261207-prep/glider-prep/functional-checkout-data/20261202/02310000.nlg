@@ -1,0 +1,9 @@
+the8x3_filename:    02310000
+full_filename:    calanus-2026-337-0-0
+ 82.00    02310000.nlg LOG FILE OPENED
+ 82.00    Version 
+ 82.00    report_heap_size(): SCI_M_FREE_HEAP=175.2K(179364 bytes)
+ 82.00                        SCI_M_MIN_FREE_HEAP=175.2K(179364 bytes)
+ 82.00                        SCI_M_SRAM_FREE_HEAP=2943.0K(3013592 bytes)
+ 82.00                        SCI_M_SRAM_MIN_FREE_HEAP=2943.0K(3013584 bytes)
+  1215 48 02310000.nlg LOG FILE CLOSED

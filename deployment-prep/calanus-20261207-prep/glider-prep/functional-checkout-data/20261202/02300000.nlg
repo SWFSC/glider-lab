@@ -1,0 +1,123 @@
+the8x3_filename:    02300000
+full_filename:    calanus-2026-336-0-0
+ 79.00    02300000.nlg LOG FILE OPENED
+ 79.00    Version 
+ 79.00    report_heap_size(): SCI_M_FREE_HEAP=175.2K(179364 bytes)
+ 79.00                        SCI_M_MIN_FREE_HEAP=175.2K(179364 bytes)
+ 79.00                        SCI_M_SRAM_FREE_HEAP=2943.0K(3013592 bytes)
+ 79.00                        SCI_M_SRAM_MIN_FREE_HEAP=2943.0K(3013584 bytes)
+624.00 30 SCIENCE SWITCHING TO COMMAND MODE
+624.00    stopping all proglets....
+774.00    PROGLET house_elf start() called
+774.00           house_elf_run(): 0 error(s) in a row. (5 is fatal)
+774.00           house_elf_run(): 0 error(s) since house_elf_begin(). (50 is fatal)
+811.00 76 PROGLET flbbcd start() called
+811.00      Opening port 2:J2
+811.00      19200 baud, N81, line buf: 256, no input data timeout(secs): 15
+811.00    bit_raise: Raising bit(0).
+811.00           flbbcd_run(): 0 error(s) in a row. (5 is fatal)
+811.00           flbbcd_run(): 0 error(s) since flbbcd_begin(). (50 is fatal)
+811.00 77 PROGLET ctd41cp start() called
+811.00      Opening port 4:J0
+811.00      9600 baud, N81, line buf: 50, no input data timeout(secs): 15
+811.00    bit_raise: Raising bit(0).
+811.00           ctd41cp_run(): 0 error(s) in a row. (5 is fatal)
+811.00           ctd41cp_run(): 0 error(s) since ctd41cp_begin(). (50 is fatal)
+811.00    PROGLET oxy4 start() called
+811.00      Opening port 8:J1
+811.00      9600 baud, N81, line buf: 150, no input data timeout(secs): 60
+811.00    bit_raise: Raising bit(2).
+811.00           oxy4_run(): 0 error(s) in a row. (5 is fatal)
+811.00           oxy4_run(): 0 error(s) since oxy4_begin(). (50 is fatal)
+811.00    PROGLET solocam start() called
+811.00       solocam_start entered
+812.00    ===== Parsed 'baud', value 0
+812.00    ===== Parsed 'file_transfer_support', value 0
+812.00    ===== Parsed 'max_metric_process_wait_secs', value 10
+812.00    ===== Parsed 'max_transfer_process_wait_secs', value 10
+812.00    ===== Parsed 'max_offload_file_size_kbytes', value 10
+812.00    ===== Parsed 'max_offload_file_xfer_time_secs', value 180
+812.00    ===== Parsed 'metric_command_control', value 0
+812.00    ===== Parsed 'status_interval_secs', value 900
+812.00    ===== Parsed 'store_max_messages', value -1
+812.00    ===== Parsed 'min_device_storage', value 5
+812.00    ===== Parsed 'max_per_image_processing_overhead_secs', value 25
+812.00    ===== Parsed 'max_per_video_processing_overhead_secs', value 5
+812.00    ===== Parsed 'diag_level', value 0
+812.00    ===== Parsed 'num_errors', value 1
+812.00    ===== Parsed 'power_up_max_wait_secs', value 90
+812.00    ===== Parsed 'cmd_ack_wait_secs', value 5
+812.00    ===== Parsed 'cmd_response_wait_secs', value 10
+812.00    ===== Parsed 'stop_max_wait_secs', value 5
+812.00    Opened solocam data file: c:/logs/02300000.cam
+812.00      Opening port 6:J4
+812.00      9600 baud, N81, line buf: 512, no input data timeout(secs): disabled
+812.00    Bit(1) raise count is now 0.
+812.00    bit_raise: Raising bit(1).
+812.00       solocam_start finished, successful
+812.00           solocam_run(): 0 error(s) in a row. (5 is fatal)
+812.00           solocam_run(): 0 error(s) since solocam_begin(). (50 is fatal)
+902.00 98 solocam, state 'RUN_POWER_UP_WAIT', No startup message, 90 secs
+907.00 99 solocam, state 'RUN_WAIT_TIME_ACK', timeout 5 secs
+912.00  1 solocam, state 'RUN_WAIT_TIME_ACK', timeout 5 secs
+912.00    solocam Max error limit reached (2)
+912.00    ERROR from PROGLET solocam : 1008
+912.00    PROGLET solocam_run() recently generated an error: 1008
+912.00           solocam_run(): 1 error(s) in a row. (5 is fatal)
+912.00           solocam_run(): 1 error(s) since solocam_begin(). (50 is fatal)
+912.00    PROGLET solocam_stop called
+932.00  7 solocam, state 'STOP_WAIT_TERMINATE_ACK', No terminate ack received in 5 secs
+937.00  9 solocam, state 'STOP_WAIT_TERMINATE_RESP', no terminate response in 10 secs
+937.00    Closed solocam data file: c:/logs/02300000.cam
+938.00    sci_uart_close(6): Closing J4
+938.00    Bit(1) raise count is now 0.
+938.00    Bit(1) use count is now 0.
+938.00    bit_close(1)
+938.00    solocam stop completed
+938.00    PROGLET solocam start() called
+938.00       solocam_start entered
+938.00    ===== Parsed 'baud', value 0
+938.00    ===== Parsed 'file_transfer_support', value 0
+938.00    ===== Parsed 'max_metric_process_wait_secs', value 10
+938.00    ===== Parsed 'max_transfer_process_wait_secs', value 10
+938.00    ===== Parsed 'max_offload_file_size_kbytes', value 10
+938.00    ===== Parsed 'max_offload_file_xfer_time_secs', value 180
+938.00    ===== Parsed 'metric_command_control', value 0
+938.00    ===== Parsed 'status_interval_secs', value 900
+938.00    ===== Parsed 'store_max_messages', value -1
+938.00    ===== Parsed 'min_device_storage', value 5
+938.00    ===== Parsed 'max_per_image_processing_overhead_secs', value 25
+938.00    ===== Parsed 'max_per_video_processing_overhead_secs', value 5
+938.00    ===== Parsed 'diag_level', value 0
+938.00    ===== Parsed 'num_errors', value 1
+938.00    ===== Parsed 'power_up_max_wait_secs', value 90
+938.00    ===== Parsed 'cmd_ack_wait_secs', value 5
+938.00    ===== Parsed 'cmd_response_wait_secs', value 10
+938.00    ===== Parsed 'stop_max_wait_secs', value 5
+938.00    Opened solocam data file: c:/logs/02300000.cam
+938.00      Opening port 6:J4
+938.00      9600 baud, N81, line buf: 512, no input data timeout(secs): disabled
+938.00    Bit(1) raise count is now 0.
+938.00    bit_raise: Raising bit(1).
+938.00       solocam_start finished, successful
+938.00           solocam_run(): 1 error(s) in a row. (5 is fatal)
+938.00           solocam_run(): 1 error(s) since solocam_begin(). (50 is fatal)
+939.00 10 sci_uart_close(2): Closing J2
+939.00    bit_lower: bit(0) is remaining raised.
+939.00    Bit(0) raise count is now 1.
+939.00    Bit(0) raise count is now 0.
+939.00    sci_uart_close(4): Closing J0
+939.00    bit_close: bit(0) is still in use.
+939.00    Bit(0) use count is now 1.
+939.00    sci_uart_close(8): Closing J1
+939.00    Bit(2) raise count is now 0.
+939.00 11 PROGLET solocam_stop called
+959.00 15 solocam, state 'STOP_WAIT_TERMINATE_ACK', No terminate ack received in 5 secs
+964.00 17 solocam, state 'STOP_WAIT_TERMINATE_RESP', no terminate response in 10 secs
+964.00    Closed solocam data file: c:/logs/02300000.cam
+964.00    sci_uart_close(6): Closing J4
+964.00    Bit(1) raise count is now 0.
+964.00    Bit(1) use count is now 0.
+964.00    bit_close(1)
+964.00    solocam stop completed
+  3098  5 02300000.nlg LOG FILE CLOSED

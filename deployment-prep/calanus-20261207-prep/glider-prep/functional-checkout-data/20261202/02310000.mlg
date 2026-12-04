@@ -1,0 +1,619 @@
+the8x3_filename:    02310000
+full_filename:    calanus-2026-337-0-0
+ 93.06 28 02310000.mlg LOG FILE OPENED
+155.69 49 sensor: m_pitch = 0.003490658503989 rad
+155.70    sensor: m_roll = -0.05235987755983 rad
+155.70    sensor: m_heading = 3.22013246992954 rad
+159.79 50 sensor: m_pitch = 0.008726646259972 rad
+159.79    sensor: m_roll = -0.054105206811824 rad
+159.79    sensor: m_heading = 3.21664181142555 rad
+163.90 51 sensor: m_pitch = 0 rad
+163.90    sensor: m_roll = -0.05235987755983 rad
+163.90    sensor: m_heading = 3.21664181142555 rad
+167.99 52 sensor: m_pitch = 0.005235987755983 rad
+167.99    sensor: m_roll = -0.05235987755983 rad
+167.99    sensor: m_heading = 3.21664181142555 rad
+172.09 53 sensor: m_pitch = 0.006981317007977 rad
+172.10    sensor: m_roll = -0.05235987755983 rad
+172.10    sensor: m_heading = 3.21664181142555 rad
+176.19 54 sensor: m_pitch = 0.006981317007977 rad
+176.19    sensor: m_roll = -0.048869219055841 rad
+176.19    sensor: m_heading = 3.21315115292156 rad
+180.30 55 sensor: m_pitch = 0.001745329251994 rad
+180.30    sensor: m_roll = -0.054105206811824 rad
+180.30    sensor: m_heading = 3.22362312843353 rad
+184.70 56 Pressure sensor has been re-calibrated, i.e. ZEROed
+            F_OCEAN_PRESSURE_MIN: 0.137 ==> 0.138
+            delta volts: 0.001, delta bar: -0.089, delta meters: -0.773
+            auto deadband(bar)+-: 0.025(bar) max allowed+-(bar): 0.200
+184.75    sensor: m_pitch = 0.008726646259972 rad
+184.75    sensor: m_roll = -0.05235987755983 rad
+184.76    sensor: m_heading = 3.21664181142555 rad
+188.41 57 sensor: m_pitch = 0.008726646259972 rad
+188.41    sensor: m_roll = -0.05235987755983 rad
+188.41    sensor: m_heading = 3.21838714067754 rad
+192.54 58 sensor: m_pitch = 0.001745329251994 rad
+192.55    sensor: m_roll = -0.05235987755983 rad
+192.55    sensor: m_heading = 3.21489648217355 rad
+194.83 59 sensor: m_pitch = 0.006981317007977 rad
+194.83    sensor: m_roll = -0.050614548307836 rad
+194.83    sensor: m_heading = 3.21489648217355 rad
+196.62 60 sensor: m_pitch = 0.001745329251994 rad
+196.62    sensor: m_roll = -0.05235987755983 rad
+196.63    sensor: m_heading = 3.21838714067754 rad
+198.22 61 sensor: m_pitch = 0.003490658503989 rad
+198.22    sensor: m_roll = -0.054105206811824 rad
+198.22    sensor: m_heading = 3.21838714067754 rad
+199.81 62 sensor: m_pitch = 0.005235987755983 rad
+199.81    sensor: m_roll = -0.054105206811824 rad
+199.81    sensor: m_heading = 3.22013246992954 rad
+221.08 76 sensor: m_pitch_deg = 0.3 deg
+221.08    sensor: m_roll_deg = -3 deg
+221.08    sensor: m_heading_deg = 184.3 deg
+225.19 77 sensor: m_pitch_deg = 0.3 deg
+225.19    sensor: m_roll_deg = -3 deg
+225.19    sensor: m_heading_deg = 184.3 deg
+229.24 78 sensor: m_pitch_deg = 0.4 deg
+229.24    sensor: m_roll_deg = -2.9 deg
+229.24    sensor: m_heading_deg = 184.3 deg
+233.34 79 sensor: m_pitch_deg = 0.2 deg
+233.34    sensor: m_roll_deg = -2.7 deg
+233.34    sensor: m_heading_deg = 184.2 deg
+237.43 80 sensor: m_pitch_deg = 0.5 deg
+237.44    sensor: m_roll_deg = -3.1 deg
+237.44    sensor: m_heading_deg = 184 deg
+241.54 81 sensor: m_pitch_deg = 0.7 deg
+241.54    sensor: m_roll_deg = -7.6 deg
+241.54    sensor: m_heading_deg = 184.5 deg
+245.64 82 sensor: m_pitch_deg = 1.4 deg
+245.64    sensor: m_roll_deg = -27.6 deg
+245.64    sensor: m_heading_deg = 183.8 deg
+252.32 83 sensor: m_pitch_deg = 0.5 deg
+252.32    sensor: m_roll_deg = -2.8 deg
+252.32    sensor: m_heading_deg = 177.9 deg
+256.37 84 sensor: m_pitch_deg = 0.3 deg
+256.37    sensor: m_roll_deg = -2.6 deg
+256.37    sensor: m_heading_deg = 185.2 deg
+260.47 85 sensor: m_pitch_deg = 1.9 deg
+260.47    sensor: m_roll_deg = 26.5 deg
+260.47    sensor: m_heading_deg = 184.8 deg
+264.56 86 sensor: m_pitch_deg = -0.5 deg
+264.57    sensor: m_roll_deg = -6.7 deg
+264.57    sensor: m_heading_deg = 187.6 deg
+268.67 87 sensor: m_pitch_deg = 0.4 deg
+268.67    sensor: m_roll_deg = -2.6 deg
+268.67    sensor: m_heading_deg = 191.8 deg
+272.77 88 sensor: m_pitch_deg = 3.7 deg
+272.77    sensor: m_roll_deg = -2.7 deg
+272.77    sensor: m_heading_deg = 184.7 deg
+276.87 89 sensor: m_pitch_deg = 3.9 deg
+276.87    sensor: m_roll_deg = -2.7 deg
+276.87    sensor: m_heading_deg = 185.5 deg
+280.96 90 sensor: m_pitch_deg = -0.6 deg
+280.96    sensor: m_roll_deg = -1.9 deg
+280.96    sensor: m_heading_deg = 185.2 deg
+285.07 91 sensor: m_pitch_deg = 0.9 deg
+285.07    sensor: m_roll_deg = -2.1 deg
+285.07    sensor: m_heading_deg = 183.6 deg
+289.17 92 sensor: m_pitch_deg = -4.9 deg
+289.17    sensor: m_roll_deg = -2 deg
+289.17    sensor: m_heading_deg = 183.8 deg
+293.32 93 sensor: m_pitch_deg = -5.5 deg
+293.32    sensor: m_roll_deg = -3.2 deg
+293.32    sensor: m_heading_deg = 182.7 deg
+:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:0.0753 C_FIN:0.0000
+297.54 94 sensor: m_pitch_deg = 2.7 deg
+297.54    sensor: m_roll_deg = 2.8 deg
+297.55    sensor: m_heading_deg = 184.9 deg
+301.50 95 sensor: m_pitch_deg = 0.3 deg
+301.50    sensor: m_roll_deg = -2 deg
+301.50    sensor: m_heading_deg = 176.9 deg
+305.59 96 sensor: m_pitch_deg = 0.6 deg
+305.59    sensor: m_roll_deg = -2.5 deg
+305.60    sensor: m_heading_deg = 184.2 deg
+309.70 97 sensor: m_pitch_deg = 0.2 deg
+309.70    sensor: m_roll_deg = -2.5 deg
+309.70    sensor: m_heading_deg = 185.1 deg
+313.79 98 sensor: m_pitch_deg = 0.6 deg
+313.79    sensor: m_roll_deg = -2.3 deg
+313.80    sensor: m_heading_deg = 184.9 deg
+317.90 99 sensor: m_pitch_deg = -0.1 deg
+317.90    sensor: m_roll_deg = -2 deg
+317.90    sensor: m_heading_deg = 184.4 deg
+322.00  0 sensor: m_pitch_deg = 1.2 deg
+322.00    sensor: m_roll_deg = -1.1 deg
+322.00    sensor: m_heading_deg = 184.8 deg
+326.10  1 sensor: m_pitch_deg = 0.4 deg
+326.10    sensor: m_roll_deg = -7 deg
+326.10    sensor: m_heading_deg = 241.4 deg
+330.15  2 sensor: m_pitch_deg = 0.4 deg
+330.15    sensor: m_roll_deg = -2.3 deg
+330.15    sensor: m_heading_deg = 279.4 deg
+334.25  3 sensor: m_pitch_deg = 0.2 deg
+334.25    sensor: m_roll_deg = -2.1 deg
+334.25    sensor: m_heading_deg = 280.8 deg
+:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:-0.0232 C_FIN:0.0000
+342.53  4 sensor: m_pitch_deg = -3.8 deg
+342.54    sensor: m_roll_deg = -3.4 deg
+342.54    sensor: m_heading_deg = 284.6 deg
+343.68  5 sensor: m_pitch_deg = 0 deg
+343.69    sensor: m_roll_deg = -2.5 deg
+343.69    sensor: m_heading_deg = 341.4 deg
+347.73  6 sensor: m_pitch_deg = 0 deg
+347.73    sensor: m_roll_deg = -2.4 deg
+347.73    sensor: m_heading_deg = 359.5 deg
+351.84  7 sensor: m_pitch_deg = -0.5 deg
+351.84    sensor: m_roll_deg = -2.4 deg
+351.85    sensor: m_heading_deg = 359.9 deg
+355.89  8 sensor: m_pitch_deg = 0.3 deg
+355.89    sensor: m_roll_deg = -11.1 deg
+355.89    sensor: m_heading_deg = 4.3 deg
+360.00  9 sensor: m_pitch_deg = -0.2 deg
+360.00    sensor: m_roll_deg = -3 deg
+360.00    sensor: m_heading_deg = 35.2 deg
+364.04 10 sensor: m_pitch_deg = 0.1 deg
+364.04    sensor: m_roll_deg = -2.5 deg
+364.04    sensor: m_heading_deg = 80.6 deg
+368.56 11 sensor: m_pitch_deg = 0.1 deg
+368.56    sensor: m_roll_deg = -2.9 deg
+368.56    sensor: m_heading_deg = 80.2 deg
+372.64 12 sensor: m_pitch_deg = -0.2 deg
+372.64    sensor: m_roll_deg = -2.6 deg
+372.64    sensor: m_heading_deg = 80.1 deg
+376.70 13 sensor: m_pitch_deg = 1 deg
+376.70    sensor: m_roll_deg = -15.2 deg
+376.70    sensor: m_heading_deg = 80.6 deg
+380.83 14 sensor: m_pitch_deg = 1.4 deg
+380.83    sensor: m_roll_deg = -2.7 deg
+380.83    sensor: m_heading_deg = 112.6 deg
+384.93 15 sensor: m_pitch_deg = 0 deg
+384.93    sensor: m_roll_deg = -2.8 deg
+384.93    sensor: m_heading_deg = 165.2 deg
+389.07 16 sensor: m_pitch_deg = 0.8 deg
+389.07    sensor: m_roll_deg = -2.8 deg
+389.08    sensor: m_heading_deg = 188.9 deg
+393.17 17 sensor: m_pitch_deg = 0.2 deg
+393.17    sensor: m_roll_deg = -2.7 deg
+393.17    sensor: m_heading_deg = 188.7 deg
+397.26 18 sensor: m_pitch_deg = 0.2 deg
+397.26    sensor: m_roll_deg = -2.9 deg
+397.26    sensor: m_heading_deg = 188.5 deg
+401.36 19 sensor: m_pitch_deg = -1.1 deg
+401.36    sensor: m_roll_deg = -3.6 deg
+401.36    sensor: m_heading_deg = 188.8 deg
+405.45 20 sensor: m_pitch_deg = 0.3 deg
+405.45    sensor: m_roll_deg = -3.5 deg
+405.45    sensor: m_heading_deg = 189.7 deg
+409.55 21 sensor: m_pitch_deg = 0.4 deg
+409.55    sensor: m_roll_deg = -2.9 deg
+409.55    sensor: m_heading_deg = 189.8 deg
+413.64 22 sensor: m_pitch_deg = 0.2 deg
+413.65    sensor: m_roll_deg = -2.9 deg
+413.65    sensor: m_heading_deg = 188.9 deg
+416.16 23 sensor: m_pitch_deg = 0.3 deg
+416.16    sensor: m_roll_deg = -3.1 deg
+416.16    sensor: m_heading_deg = 189.2 deg
+418.24 24 sensor: m_pitch_deg = 0.3 deg
+418.24    sensor: m_roll_deg = -3 deg
+418.24    sensor: m_heading_deg = 189.4 deg
+421.72 25 sensor: m_pitch_deg = 0.2 deg
+421.72    sensor: m_roll_deg = -3.1 deg
+421.72    sensor: m_heading_deg = 189.2 deg
+428.60 26 sensor: m_pitch_deg = 0.4 deg
+428.60    sensor: m_roll_deg = -3.3 deg
+428.60    sensor: m_heading_deg = 189.1 deg
+429.74 27 sensor: m_pitch_deg = 0.3 deg
+429.74    sensor: m_roll_deg = -3.1 deg
+429.74    sensor: m_heading_deg = 189.4 deg
+434.24 28 sensor: m_pitch_deg = 0.2 deg
+434.24    sensor: m_roll_deg = -2.9 deg
+434.24    sensor: m_heading_deg = 189.3 deg
+438.33 29 sensor: m_pitch_deg = 0.3 deg
+438.33    sensor: m_roll_deg = -3.1 deg
+438.33    sensor: m_heading_deg = 189.1 deg
+486.28 44 sensor: c_gps_on = 3 enum
+gps_diag(2)cyc#:340|$GPRMC,223020,A,3252.2183,N,11715.0670,W,000.0,022.9,041226,011.9,E*6A|
+gps_diag(2)cyc#:340|$GPGGA,223020,3252.2183,N,11715.0670,W,1,10,0.9,84.4,M,-35.5,M,,*43|
+gps_diag(2)cyc#:343|$GPRMC,223025,A,3252.2183,N,11715.0670,W,000.0,022.9,041226,011.9,E*6F|
+gps_diag(2)cyc#:343|$GPGGA,223025,3252.2183,N,11715.0670,W,1,10,0.9,84.4,M,-35.5,M,,*46|
+gps_diag(2)cyc#:347|$GPRMC,223030,A,3252.2182,N,11715.0670,W,000.0,022.9,041226,011.9,E*6A|
+gps_diag(2)cyc#:347|$GPGGA,223030,3252.2182,N,11715.0670,W,1,10,0.9,84.4,M,-35.5,M,,*43|
+gps_diag(2)cyc#:351|$GPRMC,223035,A,3252.2182,N,11715.0669,W,000.0,022.9,041226,011.9,E*67|
+gps_diag(2)cyc#:351|$GPGGA,223035,3252.2182,N,11715.0669,W,1,10,0.9,84.5,M,-35.5,M,,*4F|
+gps_diag(2)cyc#:355|$GPRMC,223040,A,3252.2181,N,11715.0669,W,000.0,022.9,041226,011.9,E*66|
+gps_diag(2)cyc#:355|$GPGGA,223040,3252.2181,N,11715.0669,W,1,10,0.9,84.7,M,-35.5,M,,*4C|
+gps_diag(2)cyc#:358|$GPRMC,223045,A,3252.2181,N,11715.0669,W,000.0,022.9,041226,011.9,E*63|
+gps_diag(2)cyc#:358|$GPGGA,223045,3252.2181,N,11715.0669,W,1,10,0.9,84.9,M,-35.5,M,,*47|
+gps_diag(2)cyc#:360|$GPRMC,223050,A,3252.2180,N,11715.0669,W,000.0,022.9,041226,011.9,E*66|
+gps_diag(2)cyc#:360|$GPGGA,223050,3252.2180,N,11715.0669,W,1,10,0.9,85.0,M,-35.5,M,,*4A|
+gps_diag(2)cyc#:364|$GPRMC,223055,A,3252.2180,N,11715.0669,W,000.0,022.9,041226,011.9,E*63|
+gps_diag(2)cyc#:364|$GPGGA,223055,3252.2180,N,11715.0669,W,1,10,0.9,84.8,M,-35.5,M,,*46|
+gps_diag(2)cyc#:367|$GPRMC,223100,A,3252.2179,N,11715.0671,W,000.0,022.9,041226,011.9,E*6D|
+gps_diag(2)cyc#:368|$GPGGA,223100,3252.2179,N,11715.0671,W,1,10,0.9,84.6,M,-35.5,M,,*46|
+gps_diag(2)cyc#:371|$GPRMC,223105,A,3252.2179,N,11715.0673,W,000.0,022.9,041226,011.9,E*6A|
+gps_diag(2)cyc#:371|$GPGGA,223105,3252.2179,N,11715.0673,W,1,10,0.9,84.4,M,-35.5,M,,*43|
+gps_diag(2)cyc#:374|$GPRMC,223110,A,3252.2178,N,11715.0673,W,000.0,022.9,041226,011.9,E*6F|
+gps_diag(2)cyc#:374|$GPGGA,223110,3252.2178,N,11715.0673,W,1,10,0.9,84.1,M,-35.5,M,,*43|
+gps_diag(2)cyc#:378|$GPRMC,223115,A,3252.2177,N,11715.0673,W,000.0,022.9,041226,011.9,E*65|
+gps_diag(2)cyc#:378|$GPGGA,223115,3252.2177,N,11715.0673,W,1,10,0.9,83.8,M,-35.5,M,,*47|
+:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:0.1303 C_FIN:0.0000
+gps_diag(2)cyc#:382|$GPRMC,223120,A,3252.2176,N,11715.0673,W,000.0,022.9,041226,011.9,E*62|
+gps_diag(2)cyc#:382|$GPGGA,223120,3252.2176,N,11715.0673,W,1,10,0.9,83.5,M,-35.5,M,,*4D|
+gps_diag(2)cyc#:386|$GPRMC,223125,A,3252.2175,N,11715.0674,W,000.0,022.9,041226,011.9,E*63|
+gps_diag(2)cyc#:386|$GPGGA,223125,3252.2175,N,11715.0674,W,1,10,0.9,83.3,M,-35.5,M,,*4A|
+gps_diag(2)cyc#:389|$GPRMC,223130,A,3252.2175,N,11715.0675,W,000.0,022.9,041226,011.9,E*66|
+gps_diag(2)cyc#:389|$GPGGA,223130,3252.2175,N,11715.0675,W,1,10,0.9,83.1,M,-35.5,M,,*4D|
+gps_diag(2)cyc#:393|$GPRMC,223135,A,3252.2175,N,11715.0678,W,000.0,022.9,041226,011.9,E*6E|
+gps_diag(2)cyc#:393|$GPGGA,223135,3252.2175,N,11715.0678,W,1,10,0.9,83.1,M,-35.5,M,,*45|
+gps_diag(2)cyc#:397|$GPRMC,223140,A,3252.2176,N,11715.0682,W,000.0,022.9,041226,011.9,E*6A|
+gps_diag(2)cyc#:397|$GPGGA,223140,3252.2176,N,11715.0682,W,1,10,0.9,83.1,M,-35.5,M,,*41|
+gps_diag(2)cyc#:400|$GPRMC,223145,A,3252.2176,N,11715.0686,W,000.0,022.9,041226,011.9,E*6B|
+gps_diag(2)cyc#:400|$GPGGA,223145,3252.2176,N,11715.0686,W,1,10,0.9,83.3,M,-35.5,M,,*42|
+gps_diag(2)cyc#:403|$GPRMC,223150,A,3252.2176,N,11715.0689,W,000.0,022.9,041226,011.9,E*60|
+gps_diag(2)cyc#:403|$GPGGA,223150,3252.2176,N,11715.0689,W,1,10,0.9,83.5,M,-35.5,M,,*4F|
+579.96 68 sensor: c_gps_on = 1 enum
+616.92 78 Iridium has been powered on for 4.1 secs
+616.92    Waking up Iridium... sending:ATE1
+616.92    Iridium, modem making attempt #2 at primary number (88160000500)
+621.02 79 Iridium modem matched: OK
+621.02    Waking up Iridium... sending:AT+cbst=6,0,1
+625.12 80 Iridium modem matched: OK
+625.12    Waking up Iridium... sending:AT+CSQ
+629.22 81 IRIDBUF - dump 6 chars - '
+OK
+'
+629.22    Iridium modem matched: +CSQ:2
+633.31 82 Iridium waiting for registration...
+645.60 85 Iridium dialing [ATD0088160000500]...........
+645.60    Iridium waiting for connection...
+653.79 87 Iridium modem matched: CONNECT 4800
+653.79    Iridium connected...
+653.79    Iridium logging in...
+653.79     login script expecting ====>Open<==== within 60 seconds.
+674.33 92 Iridium modem matched: Open
+674.33    Iridium logged on.
+674.33    Iridium console active and ready...
+Vehicle Name: calanus
+Curr Time: Fri Dec  4 22:33:00 2026 MT:     674
+DR  Location:  3252.217 N -11715.068 E measured      0.627 secs ago
+GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+GPS Invalid :  3252.201 N -11715.046 E measured    576.223 secs ago
+GPS Location:  3252.217 N -11715.068 E measured     62.588 secs ago
+   sensor:c_autoballast_state(enum)=0              1e+308 secs ago
+   sensor:c_climb_bpump(X)=1000                    1e+308 secs ago
+   sensor:c_dive_bpump(X)=-1000                    1e+308 secs ago
+   sensor:c_iridium_current_num(enum)=0            66.136 secs ago
+   sensor:c_thruster_depth_rate_depth(m)=0         1e+308 secs ago
+   sensor:c_thruster_depth_rate_secs(s)=0          1e+308 secs ago
+   sensor:c_thruster_surface_depth(m)=0            1e+308 secs ago
+   sensor:c_thruster_surface_secs(s)=0             1e+308 secs ago
+   sensor:c_wpt_lat(lat)=0                         1e+308 secs ago
+   sensor:c_wpt_lon(lon)=0                         1e+308 secs ago
+   sensor:m_battery(volts)=16.5526120331732         3.861 secs ago
+   sensor:m_bms_aft_current(amp)=0.116562            4.09 secs ago
+   sensor:m_bms_ebay_current(amp)=0.09125           4.121 secs ago
+   sensor:m_bms_pitch_current(amp)=0.0525           4.153 secs ago
+   sensor:m_coulomb_amphr(amp-hrs)=0.10875          4.009 secs ago
+   sensor:m_coulomb_amphr_total(amp-hrs)=193.92577        4.012 secs ago
+   sensor:m_depth(m)=0                              3.783 secs ago
+   sensor:m_digifin_leakdetect_reading(nodim)=1023        0.086 secs ago
+   sensor:m_dist_to_wpt(m)=0                       1e+308 secs ago
+   sensor:m_free_heap(bytes)=285976               672.038 secs ago
+   sensor:m_gps_mag_var(rad)=-0.207694180987325       62.679 secs ago
+   sensor:m_iridium_attempt_num(nodim)=2           57.507 secs ago
+   sensor:m_iridium_call_num(nodim)=1958           20.644 secs ago
+   sensor:m_iridium_dialed_num(nodim)=3290         28.839 secs ago
+   sensor:m_iridium_signal_strength(nodim)=2       45.221 secs ago
+   sensor:m_leakdetect_voltage(volts)=2.48907203907204        3.775 secs ago
+   sensor:m_leakdetect_voltage_forward(volts)=2.49355921855922        3.739 secs ago
+   sensor:m_leakdetect_voltage_science(volts)=2.49224664224664        3.703 secs ago
+   sensor:m_lithium_battery_relative_charge(%)=35.3580766666667        4.062 secs ago
+   sensor:m_mission_avg_speed_climbing(m/s)=0      1e+308 secs ago
+   sensor:m_mission_avg_speed_diving(m/s)=0        1e+308 secs ago
+   sensor:m_tot_num_inflections(nodim)=4867       673.986 secs ago
+   sensor:m_vacuum(inHg)=8.99671296703297           3.894 secs ago
+   sensor:m_veh_temp(c)=22.2327716727717             4.03 secs ago
+   sensor:m_water_vx(m/s)=0                        1e+308 secs ago
+   sensor:m_water_vy(m/s)=0                        1e+308 secs ago
+   sensor:u_alt_min_depth(m)=2                     1e+308 secs ago
+   sensor:u_min_water_depth(m)=0                   1e+308 secs ago
+   sensor:u_use_current_correction(nodim)=2       674.254 secs ago
+   sensor:x_fin_deadband(rad)=0.02                673.113 secs ago
+   sensor:x_last_wpt_lat(lat)=3245.05             674.054 secs ago
+   sensor:x_last_wpt_lon(lon)=-11723.25           674.052 secs ago
+:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:-0.0232 C_FIN:0.0000
+743.42 10 disabling Iridium console...
+751.60 12 Iridium has been powered on for 4.1 secs
+751.60    Waking up Iridium... sending:ATE1
+751.61    Iridium, modem making attempt #3 at secondary number (88160000500)
+755.71 13 Iridium modem matched: OK
+755.71    Waking up Iridium... sending:AT+cbst=6,0,1
+759.80 14 Iridium modem matched: OK
+759.80    Waking up Iridium... sending:AT+CSQ
+763.90 15 IRIDBUF - dump 6 chars - '
+OK
+'
+763.90    Iridium modem matched: +CSQ:5
+767.99 16 Iridium waiting for registration...
+780.29 19 Iridium dialing [ATD0088160000500]...........
+780.29    Iridium waiting for connection...
+792.54 21 Iridium modem matched: CONNECT 4800
+792.54    Iridium connected...
+792.54    Iridium console active and ready...
+Vehicle Name: calanus
+Curr Time: Fri Dec  4 22:34:58 2026 MT:     792
+DR  Location:  3252.217 N -11715.068 E measured      0.572 secs ago
+GPS TooFar:   69696969.000 N 69696969.000 E measured     1e+308 secs ago
+GPS Invalid :  3252.201 N -11715.046 E measured     694.43 secs ago
+GPS Location:  3252.217 N -11715.068 E measured    180.795 secs ago
+   sensor:c_autoballast_state(enum)=0              1e+308 secs ago
+   sensor:c_climb_bpump(X)=1000                    1e+308 secs ago
+   sensor:c_dive_bpump(X)=-1000                    1e+308 secs ago
+   sensor:c_iridium_current_num(enum)=1            49.656 secs ago
+   sensor:c_thruster_depth_rate_depth(m)=0         1e+308 secs ago
+   sensor:c_thruster_depth_rate_secs(s)=0          1e+308 secs ago
+   sensor:c_thruster_surface_depth(m)=0            1e+308 secs ago
+   sensor:c_thruster_surface_secs(s)=0             1e+308 secs ago
+   sensor:c_wpt_lat(lat)=0                         1e+308 secs ago
+   sensor:c_wpt_lon(lon)=0                         1e+308 secs ago
+   sensor:m_battery(volts)=16.5508391391507         7.829 secs ago
+   sensor:m_bms_aft_current(amp)=0.084688           8.057 secs ago
+   sensor:m_bms_ebay_current(amp)=0.083436          8.088 secs ago
+   sensor:m_bms_pitch_current(amp)=0.057813          8.12 secs ago
+   sensor:m_coulomb_amphr(amp-hrs)=0.1175           7.975 secs ago
+   sensor:m_coulomb_amphr_total(amp-hrs)=193.93452        7.979 secs ago
+   sensor:m_depth(m)=0                              7.751 secs ago
+   sensor:m_digifin_leakdetect_reading(nodim)=1022        8.207 secs ago
+   sensor:m_dist_to_wpt(m)=0                       1e+308 secs ago
+   sensor:m_free_heap(bytes)=285976               790.245 secs ago
+   sensor:m_gps_mag_var(rad)=-0.207694180987325      180.886 secs ago
+   sensor:m_iridium_attempt_num(nodim)=3           41.032 secs ago
+   sensor:m_iridium_call_num(nodim)=1959            0.101 secs ago
+   sensor:m_iridium_dialed_num(nodim)=3291         12.356 secs ago
+   sensor:m_iridium_signal_strength(nodim)=5       28.746 secs ago
+   sensor:m_leakdetect_voltage(volts)=2.48928571428571        7.743 secs ago
+   sensor:m_leakdetect_voltage_forward(volts)=2.49392551892552        7.707 secs ago
+   sensor:m_leakdetect_voltage_science(volts)=2.49233821733822        7.671 secs ago
+   sensor:m_lithium_battery_relative_charge(%)=35.35516        8.029 secs ago
+   sensor:m_mission_avg_speed_climbing(m/s)=0      1e+308 secs ago
+   sensor:m_mission_avg_speed_diving(m/s)=0        1e+308 secs ago
+   sensor:m_tot_num_inflections(nodim)=4867       792.192 secs ago
+   sensor:m_vacuum(inHg)=8.98352153846154           7.862 secs ago
+   sensor:m_veh_temp(c)=22.4632967032967            7.996 secs ago
+   sensor:m_water_vx(m/s)=0                        1e+308 secs ago
+   sensor:m_water_vy(m/s)=0                        1e+308 secs ago
+   sensor:u_alt_min_depth(m)=2                     1e+308 secs ago
+   sensor:u_min_water_depth(m)=0                   1e+308 secs ago
+   sensor:u_use_current_correction(nodim)=2       792.401 secs ago
+   sensor:x_fin_deadband(rad)=0.02                 791.26 secs ago
+   sensor:x_last_wpt_lat(lat)=3245.05             792.201 secs ago
+   sensor:x_last_wpt_lon(lon)=-11723.25           792.199 secs ago
+792.72    No login script found for processing.
+:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:-0.0261 C_FIN:0.0000
+:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:0.0232 C_FIN:0.0000
+:OOD:digifin_mgr_ctrl:OUT OF DEADBAND: M_FIN:0.0203 C_FIN:0.0000
+871.51 49 disabling Iridium console...
+974.23 79 sensor: c_argos_on = 0 enum
+  1035 97 sensor: m_bms_pitch_current = 0.020312 amp
+  1035    sensor: m_bms_ebay_current = 0.040313 amp
+  1035    sensor: m_bms_aft_current = 0.045625 amp
+  1039 98 sensor: m_bms_pitch_current = 0.020312 amp
+  1039    sensor: m_bms_ebay_current = 0.043125 amp
+  1039    sensor: m_bms_aft_current = 0.051562 amp
+  1043 99 sensor: m_bms_pitch_current = 0.020312 amp
+  1043    sensor: m_bms_ebay_current = 0.041875 amp
+  1043    sensor: m_bms_aft_current = 0.048437 amp
+  1047  0 sensor: m_bms_pitch_current = 0.020312 amp
+  1047    sensor: m_bms_ebay_current = 0.04125 amp
+  1047    sensor: m_bms_aft_current = 0.045938 amp
+  1051  1 sensor: m_bms_pitch_current = 0.020312 amp
+  1051    sensor: m_bms_ebay_current = 0.04 amp
+  1051    sensor: m_bms_aft_current = 0.04625 amp
+  1056  2 sensor: m_bms_pitch_current = 0.020312 amp
+  1056    sensor: m_bms_ebay_current = 0.041562 amp
+  1056    sensor: m_bms_aft_current = 0.048437 amp
+  1060  3 sensor: m_bms_pitch_current = 0.019375 amp
+  1060    sensor: m_bms_ebay_current = 0.041875 amp
+  1060    sensor: m_bms_aft_current = 0.048437 amp
+  1064  4 sensor: m_bms_pitch_current = 0.040313 amp
+  1064    sensor: m_bms_ebay_current = 0.044063 amp
+  1065    sensor: m_bms_aft_current = 0.050625 amp
+  1069  5 sensor: m_bms_pitch_current = 0.020312 amp
+  1069    sensor: m_bms_ebay_current = 0.039063 amp
+  1069    sensor: m_bms_aft_current = 0.045 amp
+  1073  6 sensor: m_bms_pitch_current = 0.020625 amp
+  1073    sensor: m_bms_ebay_current = 0.040625 amp
+  1073    sensor: m_bms_aft_current = 0.047188 amp
+  1077  7 sensor: m_bms_pitch_current = 0.019375 amp
+  1077    sensor: m_bms_ebay_current = 0.041562 amp
+  1077    sensor: m_bms_aft_current = 0.04875 amp
+  1081  8 sensor: m_bms_pitch_current = 0.019687 amp
+  1081    sensor: m_bms_ebay_current = 0.04125 amp
+  1081    sensor: m_bms_aft_current = 0.048437 amp
+  1085  9 sensor: m_bms_pitch_current = 0.020312 amp
+  1085    sensor: m_bms_ebay_current = 0.041562 amp
+  1085    sensor: m_bms_aft_current = 0.04875 amp
+  1089 10 sensor: m_bms_pitch_current = 0.020312 amp
+  1089    sensor: m_bms_ebay_current = 0.041562 amp
+  1089    sensor: m_bms_aft_current = 0.04875 amp
+  1093 11 sensor: m_bms_pitch_current = 0.020312 amp
+  1093    sensor: m_bms_ebay_current = 0.039687 amp
+  1093    sensor: m_bms_aft_current = 0.045938 amp
+  1097 12 sensor: m_bms_pitch_current = 0.020312 amp
+  1097    sensor: m_bms_ebay_current = 0.040625 amp
+  1097    sensor: m_bms_aft_current = 0.047812 amp
+  1101 13 sensor: m_bms_pitch_current = 0.019375 amp
+  1101    sensor: m_bms_ebay_current = 0.041562 amp
+  1101    sensor: m_bms_aft_current = 0.049063 amp
+  1105 14 sensor: m_bms_pitch_current = 0.02 amp
+  1105    sensor: m_bms_ebay_current = 0.04125 amp
+  1106    sensor: m_bms_aft_current = 0.049063 amp
+  1110 15 sensor: m_bms_pitch_current = 0.020312 amp
+  1110    sensor: m_bms_ebay_current = 0.04125 amp
+  1110    sensor: m_bms_aft_current = 0.04875 amp
+  1114 16 sensor: m_bms_pitch_current = 0.020312 amp
+  1114    sensor: m_bms_ebay_current = 0.04125 amp
+  1114    sensor: m_bms_aft_current = 0.049063 amp
+  1118 17 sensor: m_bms_pitch_current = 0.020312 amp
+  1118    sensor: m_bms_ebay_current = 0.04 amp
+  1118    sensor: m_bms_aft_current = 0.046875 amp
+  1122 18 sensor: m_bms_pitch_current = 0.020625 amp
+  1122    sensor: m_bms_ebay_current = 0.040937 amp
+  1122    sensor: m_bms_aft_current = 0.048125 amp
+  1125 19 sensor: m_bms_pitch_current = 0.02 amp
+  1125    sensor: m_bms_ebay_current = 0.041875 amp
+  1125    sensor: m_bms_aft_current = 0.050625 amp
+  1127 20 sensor: m_bms_pitch_current = 0.020625 amp
+  1127    sensor: m_bms_ebay_current = 0.041875 amp
+  1127    sensor: m_bms_aft_current = 0.050625 amp
+  1129 21 sensor: m_bms_pitch_current = 0.020625 amp
+  1129    sensor: m_bms_ebay_current = 0.043125 amp
+  1129    sensor: m_bms_aft_current = 0.052188 amp
+  1131 22 sensor: m_bms_pitch_current = 0.020937 amp
+  1131    sensor: m_bms_ebay_current = 0.043125 amp
+  1131    sensor: m_bms_aft_current = 0.052188 amp
+  1132    sensor: c_thruster_on = 30 %
+  1133 23 sensor: m_bms_pitch_current = 0.02125 amp
+  1133    sensor: m_bms_ebay_current = 0.042188 amp
+  1133    sensor: m_bms_aft_current = 0.051562 amp
+  1137 24 sensor: m_bms_pitch_current = 0.074688 amp
+  1137    sensor: m_bms_ebay_current = 0.074062 amp
+  1137    sensor: m_bms_aft_current = 0.103124 amp
+  1141 25 sensor: m_bms_pitch_current = 0.098438 amp
+  1141    sensor: m_bms_ebay_current = 0.147812 amp
+  1141    sensor: m_bms_aft_current = 0.195624 amp
+  1149 26 sensor: m_bms_pitch_current = 0.115626 amp
+  1149    sensor: m_bms_ebay_current = 0.171564 amp
+  1149    sensor: m_bms_aft_current = 0.18844 amp
+  1151 27 sensor: m_bms_pitch_current = 0.097188 amp
+  1151    sensor: m_bms_ebay_current = 0.171564 amp
+  1151    sensor: m_bms_aft_current = 0.225 amp
+  1153 28 sensor: m_bms_pitch_current = 0.097188 amp
+  1153    sensor: m_bms_ebay_current = 0.145312 amp
+  1153    sensor: m_bms_aft_current = 0.192188 amp
+  1154    sensor: c_thruster_on = 0 %
+  1154 29 sensor: m_bms_pitch_current = 0.098126 amp
+  1154    sensor: m_bms_ebay_current = 0.145312 amp
+  1154    sensor: m_bms_aft_current = 0.192188 amp
+  1159 30 sensor: m_bms_pitch_current = 0.048125 amp
+  1159    sensor: m_bms_ebay_current = 0.121876 amp
+  1159    sensor: m_bms_aft_current = 0.149688 amp
+  1163 31 sensor: m_bms_pitch_current = 0.020312 amp
+  1163    sensor: m_bms_ebay_current = 0.040937 amp
+  1163    sensor: m_bms_aft_current = 0.049375 amp
+  1167 32 sensor: m_bms_pitch_current = 0.020312 amp
+  1167    sensor: m_bms_ebay_current = 0.03875 amp
+  1167    sensor: m_bms_aft_current = 0.046562 amp
+  1171 33 sensor: m_bms_pitch_current = 0.020312 amp
+  1171    sensor: m_bms_ebay_current = 0.040625 amp
+  1171    sensor: m_bms_aft_current = 0.048125 amp
+  1175 34 sensor: m_bms_pitch_current = 0.019375 amp
+  1175    sensor: m_bms_ebay_current = 0.040937 amp
+  1175    sensor: m_bms_aft_current = 0.049063 amp
+  1179 35 sensor: m_bms_pitch_current = 0.02 amp
+  1179    sensor: m_bms_ebay_current = 0.040937 amp
+  1179    sensor: m_bms_aft_current = 0.049375 amp
+  1182 36 sensor: m_bms_pitch_current = 0.02 amp
+  1182    sensor: m_bms_ebay_current = 0.040937 amp
+  1182    sensor: m_bms_aft_current = 0.049687 amp
+  1183 37 sensor: m_bms_pitch_current = 0.020937 amp
+  1183    sensor: m_bms_ebay_current = 0.040937 amp
+  1183    sensor: m_bms_aft_current = 0.049687 amp
+  1187 38 sensor: m_bms_pitch_current = 0.02125 amp
+  1187    sensor: m_bms_ebay_current = 0.039063 amp
+  1187    sensor: m_bms_aft_current = 0.053437 amp
+  1191 39 sensor: m_bms_pitch_current = 0.020312 amp
+  1191    sensor: m_bms_ebay_current = 0.039687 amp
+  1191    sensor: m_bms_aft_current = 0.046562 amp
+  1195 40 sensor: m_bms_pitch_current = 0.020312 amp
+  1195    sensor: m_bms_ebay_current = 0.040937 amp
+  1195    sensor: m_bms_aft_current = 0.048437 amp
+  1199 41 sensor: m_bms_pitch_current = 0.019062 amp
+  1200    sensor: m_bms_ebay_current = 0.040937 amp
+  1200    sensor: m_bms_aft_current = 0.049375 amp
+  1204 42 sensor: m_bms_pitch_current = 0.020312 amp
+  1204    sensor: m_bms_ebay_current = 0.040937 amp
+  1204    sensor: m_bms_aft_current = 0.049687 amp
+  1208 43 sensor: m_bms_pitch_current = 0.020312 amp
+  1208    sensor: m_bms_ebay_current = 0.040625 amp
+  1208    sensor: m_bms_aft_current = 0.049063 amp
+  1212 44 sensor: m_bms_pitch_current = 0.020312 amp
+  1212    sensor: m_bms_ebay_current = 0.039063 amp
+  1212    sensor: m_bms_aft_current = 0.049375 amp
+  1215 45 sensor: m_bms_pitch_current = 0.020937 amp
+  1215    sensor: m_bms_ebay_current = 0.040937 amp
+  1215    sensor: m_bms_aft_current = 0.04875 amp
+  1223 48 write_segment_closing_diag_info():
+             name in ALLCAPS means CRITICAL device (* => SUPERCRITICAL)
+                  [I Installed] [- Not_Installed]
+                    [u In_use] [- Not_In_use] [X Out_of_Service]
+             name       limits     stats (#total/#mission/#segment)
+                        os w/s w/m os       errors      warnings      oddities
+ 0        simdrvr  -
+ 1    test_driver  -
+ 2          ARGOS* I u  -1  20   5  0
+ 3       WATCHDOG  I u  -1  -1  -1  0
+ 4        DEADMAN  I u  -1  20   5  0
+ 5        CONSOLE* I u  -1  20   5  0
+ 6            GPS  I u  -1  20   5  0
+ 7   attitude_rev  I u   3  20   5  0
+ 8 ocean_pressure  I u   3  20   5  0
+ 9         vacuum  I u   3  20   5  0
+10        battery  I u   3  20   5  0
+11       air_pump  I u   3  20   5  0
+12    pitch_motor  I u   3  20   5  0
+13  science_super  I u   3  20   5  0
+14        digifin  I u   3  20   5  0
+15      altimeter  I u   3  20   5  0
+16  altimeter_232  -
+17        IRIDIUM* I u  -1  20   5  0
+18     leakdetect  I u   3  20   5  0
+19       recovery  -
+20        coulomb  I u   3  20   5  0
+21       veh_temp  I u   3  20   5  0
+22  BUOYANCY_PUMP  -
+23        DE_PUMP  -
+24        HD_PUMP  I u   3  20   5  0
+25       thruster  I u   3  20   5  0
+devices:(t/m/s) errs:   0/   0/   0 warn:   0/   0/   0 odd:   0/   0/   0
+  1223    print_device_queue():
+   0 argos
+   1 gps
+  1223    print_all_devices():
+  Time since device sched start this cycle(ms) = 1215618
+  device scheduler total allowable run time(ms)= 1254134
+  device drivers called normally               = yes
+
+                                    call 
+                           last  # again recal      run(ms)            allow 
+ #         NAME         S -DTms       ms +DTms last  min  avg  max Rmax   ms
+ 0        simdrvr _ _ _ 2
+ 1    test_driver _ _ _ 2
+ 2          ARGOS I U _ 0     0  2   500   375    0    0 1754 4721    0 6000 
+ 3       WATCHDOG I U _ 0     0  1 DONE  DONE     0    0    0    1    0  500 
+ 4        DEADMAN I U _ 0     0  1 DONE  DONE     0    0    0    1    0  500 
+ 5        CONSOLE I U _ 0     0  1 DONE  DONE     0    0    0    1    0  500 
+ 6            GPS I U _ 0     0  2  1000   995    0    0    3    7    0 6000 
+ 7   attitude_rev I U _ 0     0  2 DONE  DONE     1    0    1    2    5 1000 
+ 8 ocean_pressure I U _ 0     0  2 DONE  DONE   450    0  348  456    0 2000 
+ 9         vacuum I U _ 0     0  2 DONE  DONE    50    0    3   50    0  500 
+10        battery I U _ 0     0  2 DONE  DONE    40    0   13   40    0  500 
+11       air_pump I U _ 0     0  1 DONE  DONE     0    0    0    2    0  500 
+12    pitch_motor I U _ 0     0  2 DONE  DONE     1    0    1    1    0 2000 
+13  science_super I U _ 0     0  3     1    -4    0    0    0  199    0 5000 
+14        digifin I U _ 0     0  1 DONE  DONE   499  498 4332 5285    0 1000*
+15      altimeter I U _ 0     0  1 DONE  DONE     0    0    0    0    0  500 
+16  altimeter_232 _ _ _ 2
+17        IRIDIUM I U _ 0     0  1 DONE  DONE     0    0    0  304    0 1500 
+18     leakdetect I U _ 0     0  2 DONE  DONE   120    0   13  120    0 1000 
+19       recovery _ _ _ 2
+20        coulomb I U _ 0     0  1 DONE  DONE   220  220  220  226  224 1000 
+21       veh_temp I U _ 0     0  1 DONE  DONE    50   50   50   50    0  500 
+22  BUOYANCY_PUMP _ _ _ 2
+23        DE_PUMP _ _ _ 2
+24        HD_PUMP I U _ 0     0  1 DONE  DONE    40    0   33   41    0 2000 
+25       thruster I U _ 0     0  1 DONE  DONE     0    0    0    1    0  500 
+>>>>SOME DEVICES xxx_ctrl() RAN TOO LONG<<<<<
+  1223    Done:print_all_devices()
+  1223    Done:write_segment_closing_diag_info():
+  1223    02310000.mlg LOG FILE CLOSED
