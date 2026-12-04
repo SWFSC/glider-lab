@@ -1,0 +1,27 @@
+# Thu Nov 12 20:42:59 2026
+# From GliderDos: Exit command
+f_ocean_pressure_min(volts) 0.137436
+m_avg_climb_rate(m/s) -0.165649
+m_avg_speed(m/s) 0.008151
+m_avg_upward_inflection_time(sec) 77.654407
+m_battery(volts) 14.161576
+m_coulomb_amphr_total(amp-hrs) 193.313278
+m_iridium_call_num(nodim) 1957.000000
+m_iridium_dialed_num(nodim) 3278.000000
+m_lat(lat) 3252.217500
+m_lon(lon) -11715.065400
+m_pump_effective_num_cycles(nodim) 2438.000000
+m_tot_ballast_pumped_energy(kjoules) 0.000000
+m_tot_horz_dist(km) 7277.404666
+m_tot_num_inflections(nodim) 4867.000000
+m_tot_num_thermal_valve_cmd(nodim) 5910.000000
+m_weight_drop(bool) 0.000000
+s_water_depth_avg(m) 750.000000
+s_water_depth_delta(m) 0.000000
+s_water_depth_wavelength(m) 100.000000
+x_hover_ballast_deep(cc) 0.000000
+x_hover_ballast_shallow(cc) 0.000000
+x_hover_depth_deep(m) 0.000000
+x_hover_depth_shallow(m) 0.000000
+x_last_wpt_lat(lat) 3245.050000
+x_last_wpt_lon(lon) -11723.250000
