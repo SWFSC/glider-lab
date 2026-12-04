@@ -85,16 +85,10 @@ m_avg_thruster_power 600
 ## Science
 c_flbbcd_on 900			
 c_profile_on 900
-c_dmon_on 900
+# c_dmon_on 900
 c_oxy4_on 900
-c_bsipar_on 900
-c_ad2cp_on 900 
-c_azfp_on 900
+# c_bsipar_on 900
+# c_ad2cp_on 900 
+# c_azfp_on 900
 c_solocam_on 900
-c_wispr_on 900
-
-
-
-
-
-
+# c_wispr_on 900

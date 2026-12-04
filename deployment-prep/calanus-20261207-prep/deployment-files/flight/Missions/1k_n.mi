@@ -32,7 +32,7 @@ sensor: u_use_current_correction(nodim)  2  #  0 calculate, but do not use m_wat
 sensor: u_use_file_compression(bool)     1  # 0 disables compression, 1 enables compression
 
 #ALTIMETER SETTINGS
-sensor:	u_alt_min_depth(m)	       50   # how deep glider must be to use the altimeter
+sensor:	u_alt_min_depth(m)	       40   # how deep glider must be to use the altimeter
 sensor: u_alt_reduced_usage_mode(bool)  1   # Set to 1 for on (only turn on altimeter when necessary), 0 for off (altimeter always on)
 sensor: u_alt_reqd_good_in_a_row(nodim) 2   # how many in a row we require before accepting reading
 sensor: u_alt_filter_enabled(bool)      1   # enable median filter depth for altitude
